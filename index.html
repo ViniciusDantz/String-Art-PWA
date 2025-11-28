@@ -22,7 +22,7 @@
 </head>
 <body>
 <header>
-  <h2>🎯 String Art Player — PWA (offline)</h2>
+  <h2>🎯 String Art Player</h2>
 </header>
 <main>
   <section>
@@ -32,14 +32,14 @@
     </div>
     <div><textarea id="jsonInput" placeholder='Cole o JSON aqui...'></textarea></div>
     <div class="controls">
-      <button id="btnPrev">⏮️ Anterior</button>
-      <button id="btnPlay" class="primary">▶️ Play</button>
-      <button id="btnPause">⏸️ Pausar</button>
-      <button id="btnNext">⏭️ Próximo</button>
+      <button id="btnPrev">⏮️</button>
+      <button id="btnPlay" class="primary">▶️</button>
+      <button id="btnPause">⏸️</button>
+      <button id="btnNext">⏭️</button>
       <button id="btnSave">💾 Salvar (local)</button>
       <button id="btnSync">🔁 Sincronizar</button>
-      <label class="small">Intervalo(s): <input id="interval" type="number" value="5" min="1"></label>
-      <label class="small"><input id="chkVoice" type="checkbox"> Voz</label>
+      <label class="small">Intervalo: <input id="interval" type="number" value="10" min="1"> segundos</label>
+      <label class="small"><input id="chkVoice" type="checkbox" checked> Voz</label>
     </div>
 
     <div id="svgContainer"></div>

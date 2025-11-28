@@ -116,6 +116,8 @@ function renderSVG(pins_count, fromIdx, toIdx, size = Math.min(window.innerWidth
     svg += `<line x1="${x1.toFixed(2)}" y1="${y1.toFixed(2)}" x2="${x2.toFixed(2)}" y2="${y2.toFixed(2)}" stroke="#e11d48" stroke-width="2"/>`;
     svg += `<circle cx="${x1.toFixed(2)}" cy="${y1.toFixed(2)}" r="${pinRadius+1}" fill="#2563eb"/>`;
     svg += `<circle cx="${x2.toFixed(2)}" cy="${y2.toFixed(2)}" r="${pinRadius+1}" fill="#16a34a"/>`;
+    svg += `<text x="${(x1 + 10).toFixed(2)}" y="${(y1 + 10).toFixed(2)}" fill="#e11d48" font-size="40">${fromIdx}</text>`;
+    svg += `<text x="${(x2 + 10).toFixed(2)}" y="${(y2 + 10).toFixed(2)}" fill="#e11d48" font-size="40">${toIdx}</text>`;
   }
   svg += `</svg>`;
   svgContainer.innerHTML = svg;
